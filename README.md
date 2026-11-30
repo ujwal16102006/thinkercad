@@ -22,3 +22,7 @@
                         
 8)Super trugg blor Soil moisture sensor
                                             https://www.tinkercad.com/things/7GIc8uJvl4V-super-trug-blorr?sharecode=mLkd-uLY8gnrONZqqkkrQiSTVLDq40M-S9T_4P7Byv8
+
+videos
+
+https://drive.google.com/drive/folders/1py9CT3lGpHcslDJfItE4Mmp3nYeFfx5_?usp=sharing
